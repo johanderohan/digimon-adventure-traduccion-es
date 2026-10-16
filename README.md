@@ -2,6 +2,8 @@
 
 [![Invítame a un café en Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanderohan)
 
+Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en Castellano](https://parchesencastellano.com/traducciones/psp/digimon-adventure)**.
+
 Traducción al **español de España** de *Digimon Adventure* (デジモンアドベンチャー, PSP, Namco Bandai
 Games, 2013), el juego que repasa la primera serie de anime de Digimon —de la llegada a la Isla File a
 la batalla final contra Apocalymon—, con episodios extra protagonizados por héroes de otras
