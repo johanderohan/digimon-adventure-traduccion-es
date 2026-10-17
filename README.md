@@ -14,7 +14,7 @@ el juego. Necesitas tu propia copia para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0](../../releases/tag/v1.0)**.
+Última versión: **[v1.0.1](../../releases/tag/v1.0.1)**.
 
 | Parte | Estado |
 |---|---|
@@ -52,7 +52,8 @@ Se ha comprobado en emulador (PPSSPP) con la imagen exacta que genera este parch
   los datos instalados son los del juego traducido y el juego los lee.
 - Siete rondas de pruebas en emulador; la última, sobre la imagen exacta que genera este parche.
 
-**No se ha jugado de principio a fin** ni se ha probado en una PSP real. Del episodio 3 en adelante
+**No se ha jugado de principio a fin** ni se ha probado aún en una PSP o PS Vita reales (la v1.0.1
+corrige un cuelgue en PS Vita con Adrenaline, reproducido y comprobado en emulador). Del episodio 3 en adelante
 el guion se ha revisado con herramientas y lectura, no en pantalla.
 
 Limitaciones conocidas:
@@ -91,7 +92,7 @@ Limitaciones conocidas:
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) o xdeltaUI.
    - **Linux / macOS**: `xdelta3 -d -s "Digimon Adventure (Japan).iso" parche.xdelta "Digimon Adventure (ES).iso"`
-5. Comprueba que la ISO resultante mide **1.676.601.344 bytes** y tiene MD5 **`b7920bb87f7eee939b2f74391fe11236`**.
+5. Comprueba que la ISO resultante mide **1.676.601.344 bytes** y tiene MD5 **`8e32eb72943357c9aa21976cc11c019e`**.
 6. Juega en **PPSSPP** (versión reciente), en una **PSP con firmware personalizado** o en **PS Vita con
    Adrenaline**. El parche lleva el ejecutable sin cifrar, como es habitual en las traducciones de PSP.
 
@@ -102,6 +103,13 @@ Limitaciones conocidas:
   opción «Instalar datos» del juego traducido. Las partidas guardadas sí sirven.
 
 ## Cambios
+
+### v1.0.1 — 17 de octubre de 2026
+
+- Corregida la pantalla negra tras los logos en PS Vita con Adrenaline (y en cualquier consola que
+  cargue el juego en otra dirección de memoria, por ejemplo con plugins): unos saltos nuevos del motor
+  de texto tenían la dirección fija. Si tienes la v1.0, aplica el parche nuevo sobre la ISO japonesa
+  original.
 
 ### v1.0 — 16 de octubre de 2026
 
