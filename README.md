@@ -14,7 +14,7 @@ el juego. Necesitas tu propia copia para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0.1](../../releases/tag/v1.0.1)**.
+Última versión: **[v1.1](../../releases/tag/v1.1)**.
 
 | Parte | Estado |
 |---|---|
@@ -25,7 +25,7 @@ el juego. Necesitas tu propia copia para aplicarlo.
 | Caracteres españoles | **á é í ó ú ü ñ Á É Í Ó Ú Ü Ñ ¡ ¿ « »** añadidos a la fuente del juego |
 | Texto proporcional | Sí: cada letra ocupa su anchura real, sin cortes a mitad de palabra |
 | Instalación de datos | Funciona: los datos de instalación se generan cifrados a partir del juego traducido |
-| Vídeos | Se quedan como en el original (evoluciones, apertura del anime y créditos) |
+| Vídeos | 69 subtítulos en 16 vídeos. Se conserva el audio japonés. |
 | Revisión durante una partida | **Parcial**: episodios 1 y 2 completos (ver abajo) |
 
 El logotipo, el copyright y los vídeos se quedan como en el original. Los nombres siguen la forma
@@ -50,7 +50,7 @@ Se ha comprobado en emulador (PPSSPP) con la imagen exacta que genera este parch
   vídeos, tutoriales) y Sistema.
 - Guardar y cargar partida, título de la partida guardada en castellano, e **instalación de datos**:
   los datos instalados son los del juego traducido y el juego los lee.
-- Siete rondas de pruebas en emulador; la última, sobre la imagen exacta que genera este parche.
+- Siete rondas de pruebas en emulador en las versiones anteriores. Las pruebas de vídeo de la 1.1 se detallan en los cambios.
 
 **No se ha jugado de principio a fin** ni se ha probado aún en una PSP o PS Vita reales (la v1.0.1
 corrige un cuelgue en PS Vita con Adrenaline, reproducido y comprobado en emulador). Del episodio 3 en adelante
@@ -66,7 +66,7 @@ Limitaciones conocidas:
   «Digievo.».
 - Algunas etiquetas emergentes de combate (por ejemplo «Emboscada» o «Sexto sentido») no se han visto
   en pantalla durante las pruebas.
-- Los vídeos (evoluciones, apertura del anime y créditos) se quedan en japonés. Si encuentras una errata, un texto cortado o algo que no funciona, abre una
+- La canción de apertura y los rótulos de las evoluciones y créditos siguen en japonés. Si encuentras una errata, un texto cortado o algo que no funciona, abre una
 [incidencia](../../issues).
 
 ## Cómo aplicar el parche
@@ -92,7 +92,7 @@ Limitaciones conocidas:
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) o xdeltaUI.
    - **Linux / macOS**: `xdelta3 -d -s "Digimon Adventure (Japan).iso" parche.xdelta "Digimon Adventure (ES).iso"`
-5. Comprueba que la ISO resultante mide **1.676.601.344 bytes** y tiene MD5 **`8e32eb72943357c9aa21976cc11c019e`**.
+5. Comprueba que la ISO resultante mide **1.676.613.632 bytes** y tiene MD5 **`cf057bcf28df618b779730ae46f13e63`**.
 6. Juega en **PPSSPP** (versión reciente), en una **PSP con firmware personalizado** o en **PS Vita con
    Adrenaline**. El parche lleva el ejecutable sin cifrar, como es habitual en las traducciones de PSP.
 
@@ -103,6 +103,12 @@ Limitaciones conocidas:
   opción «Instalar datos» del juego traducido. Las partidas guardadas sí sirven.
 
 ## Cambios
+
+### v1.1 — Subtítulos de vídeo
+
+Se añaden 69 subtítulos en castellano a 16 vídeos. El juego los dibuja al reproducirlos y conserva la imagen y el audio japoneses. La canción de apertura, los rótulos de las evoluciones y los créditos originales se mantienen.
+
+Se ha comprobado el dibujo de los 69 subtítulos en una prueba dirigida y se han reproducido tres de los vídeos en PPSSPP. Falta comprobar los demás en contexto y probar en PSP y PS Vita.
 
 ### v1.0.1 — 17 de octubre de 2026
 
@@ -118,6 +124,8 @@ Limitaciones conocidas:
 
 ## Créditos
 
+- Tiempos y referencia inglesa de los vídeos a partir de [los subtítulos de zlotny](https://github.com/zlotny/traduccion-castellano-digimon-adventure/tree/main/videos/subs). Redacción adaptada al guion de esta edición.
+- Fuente de los subtítulos de vídeo, Liberation Sans Bold (SIL OFL).
 - Traducción, revisión, herramientas y parche: johanderohan, con ayuda de IA.
 - Cifrado de los datos de instalación con la biblioteca `libkirk` incluida en
   [PPSSPP](https://www.ppsspp.org/), emulador usado también para la depuración y las pruebas.
